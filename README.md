@@ -1,30 +1,42 @@
-## 👋 Hi
+# Zhenyu Wang · 王镇宇
 
-- 🤖 Focus: AI Infra, Agent Infra, and backend systems.
-- 💻 Tools: Go, Python, JavaScript, Kubernetes, and MySQL.
-- 🌱 Learning: Ascend C operator development and performance optimization.
-- 📝 Blog: [AI Infra & Agent Notes](https://wzy-personal-notes.franklin20011223.chatgpt.site)
-- 📫 Email: [1921817430@qq.com](mailto:1921817430@qq.com)
+I’m **bugkeep**, a master’s student in Computer Technology at Hefei University of Technology. I work on AI agents and the systems behind them. I’m particularly interested in what an agent needs to remember when a user comes back to edit its work.
 
----
+[Engineering notes](https://wzy-personal-notes.franklin20011223.chatgpt.site) · [Learning log](https://wzy-personal-notes.franklin20011223.chatgpt.site/learning) · [Certificates](https://wzy-personal-notes.franklin20011223.chatgpt.site/achievements) · [Email](mailto:1921817430@qq.com)
 
-## 🛠️ Currently Working On
+## [ai-draw](https://github.com/bugkeep/ai-draw) · Draw Agent Studio
 
-- 🎨 Building [ai-draw](https://github.com/bugkeep/ai-draw), a conversational drawing agent with Excalidraw.
-- 🧩 Exploring agent memory, context management, and tool calling.
-- 🔧 Contributing to open-source infrastructure and developer tools.
+<a href="https://github.com/bugkeep/ai-draw#demos"><img align="right" width="36%" src="https://raw.githubusercontent.com/bugkeep/ai-draw/main/docs/assets/lighthouse.png" alt="A moonlit lighthouse drawn with ai-draw"></a>
 
-[Learning Notes](https://wzy-personal-notes.franklin20011223.chatgpt.site/learning) · [Achievements](https://wzy-personal-notes.franklin20011223.chatgpt.site/achievements)
+I created and maintain **ai-draw**, a self-hosted drawing app built on Excalidraw. You can ask for a lighthouse, move the boat by hand, then ask the agent to brighten the beam on the same canvas.
 
----
+In an early version I used Codex to add [voice-controlled selection](https://github.com/bugkeep/ai-draw/pull/35). Today I work on [drawing agents’ memory](https://github.com/bugkeep/ai-draw/blob/main/studio/child_drawing_memory.py) and [how manual edits interact with incoming changes](https://github.com/bugkeep/ai-draw/blob/main/tests/test_manual_edits.py). I also maintain the [Windows installer](https://github.com/bugkeep/ai-draw/blob/main/docs/windows-install.md) and [publish releases](https://github.com/bugkeep/ai-draw/releases).
 
-<details>
-<summary>📦 Open-source contributions</summary>
+[Watch the demos](https://github.com/bugkeep/ai-draw#demos) · [Try an editable drawing](https://github.com/bugkeep/ai-draw/blob/main/docs/assets/cafe-structural-memory-full-20261022.excalidraw) · [Get started](https://github.com/bugkeep/ai-draw#quick-start) · [中文文档](https://github.com/bugkeep/ai-draw/blob/main/README.zh-CN.md)
+
+<br clear="right">
+
+[![GitHub stars](https://img.shields.io/github/stars/bugkeep/ai-draw?style=flat-square&label=stars&color=265c99)](https://github.com/bugkeep/ai-draw/stargazers)
+[![XERJ Corpus Hub contributor](https://hub.xerj.org/contributors/bugkeep/badge.svg)](https://hub.xerj.org/contributors/bugkeep)
+
+XERJ invited me to contribute ai-draw to its [Corpus Hub](https://hub.xerj.org/corpus/bugkeep--ai-draw). The indexed snapshot includes my [work on drawing checkpoints and agent memory](https://github.com/bugkeep/ai-draw/commit/1cf2d4903e343debefeec1ee31e482728ff14ab4).
+
+## Upstream contributions
 
 <!--START_SECTION:merged_pr_stats-->
 ![upstream PRs](https://img.shields.io/badge/upstream_PRs-48-238636?style=flat-square&logo=github&logoColor=white)
 ![upstream repos](https://img.shields.io/badge/upstream_repos-9-1F6FEB?style=flat-square&logo=github&logoColor=white)
 <!--END_SECTION:merged_pr_stats-->
+
+| Merged PR | What I changed |
+| --- | --- |
+| [vLLM #41357](https://github.com/vllm-project/vllm/pull/41357) | Prevented an expired RPC deadline from turning into an indefinite wait for a worker response. |
+| [Kimi CLI #2132](https://github.com/MoonshotAI/kimi-cli/pull/2132) | Restored conversation history and tool updates when an editor reopens an ACP session. |
+| [Casvisor #94](https://github.com/casvisor/casvisor/pull/94) | Fixed worker deployment when a Kubernetes node takes longer than expected to become ready. |
+| [Mooncake #3836](https://github.com/kvcache-ai/Mooncake/pull/3836) | Distinguished startup-only settings from candidates for runtime updates in TENT. |
+
+<details>
+<summary>All merged pull requests by repository · updated by GitHub Actions</summary>
 
 <!--START_SECTION:merged_prs_showcase-->
 The number I watch on GitHub is not stars. It is the patches a maintainer
@@ -126,3 +138,11 @@ _Updated nightly by [a small GitHub Actions workflow](https://github.com/bugkeep
 <!--END_SECTION:merged_prs_showcase-->
 
 </details>
+
+## Research and community
+
+- **KubeEdge Ianvs** · I proposed [a repair agent for failed benchmarking jobs](https://github.com/kubeedge/ianvs/pull/1034). The proposal is under review.
+- **MetaX (沐曦)** · I received a youth open-source grant and a trophy from the MetaX open-source community.
+- **Research** · I study how to reconstruct editable CAD models of mechanical parts from a single image, including how to preserve holes and other geometric details.
+
+I work with Go, Python, JavaScript, Kubernetes and MySQL. I’m also learning Ascend C operator development and performance analysis.
