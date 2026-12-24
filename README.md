@@ -1,4 +1,4 @@
-# Zhenyu Wang · 王镇宇
+
 
 I’m **bugkeep**, a master’s student in Computer Technology at Hefei University of Technology. I work on AI agents and the systems behind them. I’m particularly interested in what an agent needs to remember when a user comes back to edit its work.
 
